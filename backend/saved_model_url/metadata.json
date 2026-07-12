@@ -1,0 +1,36 @@
+{
+  "metrics": {
+    "Accuracy": 94.05074365704287,
+    "Precision": 93.29320722269992,
+    "Recall": 94.92563429571304,
+    "F1-Measure": 94.10234171725932,
+    "ROC-AUC": 98.35814486443789
+  },
+  "features": [
+    "domain_age",
+    "ratio_intHyperlinks",
+    "ratio_extHyperlinks",
+    "nb_hyperlinks",
+    "safe_anchor",
+    "domain_registration_length",
+    "links_in_tags",
+    "longest_word_path",
+    "nb_www",
+    "ratio_digits_url",
+    "phish_hints",
+    "char_repeat",
+    "avg_word_path",
+    "longest_words_raw",
+    "avg_word_host",
+    "shortest_word_host",
+    "domain_in_title",
+    "avg_words_raw",
+    "length_url",
+    "nb_dots"
+  ],
+  "class_mapping": {
+    "legitimate": 0,
+    "phishing": 1
+  },
+  "notes": "Trained only on features derivable from URL text + fetched HTML + WHOIS lookup. Excludes page_rank/google_index/web_traffic, which historically relied on now-defunct or paid third-party services (Alexa, Google index API, Open PageRank)."
+}

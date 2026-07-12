@@ -1,0 +1,22 @@
+[
+  "domain_age",
+  "ratio_intHyperlinks",
+  "ratio_extHyperlinks",
+  "nb_hyperlinks",
+  "safe_anchor",
+  "domain_registration_length",
+  "links_in_tags",
+  "longest_word_path",
+  "nb_www",
+  "ratio_digits_url",
+  "phish_hints",
+  "char_repeat",
+  "avg_word_path",
+  "longest_words_raw",
+  "avg_word_host",
+  "shortest_word_host",
+  "domain_in_title",
+  "avg_words_raw",
+  "length_url",
+  "nb_dots"
+]
